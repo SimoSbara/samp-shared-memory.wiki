@@ -39,3 +39,12 @@
 > * returns 0 on success.
 > * returns 1 on fail with automatic destroy of the segment and printf in console of the error.
 > * returns 2 on collision with another process reading/writing.
+
+### Get the Size in Bytes of an existing Shared Memory Segment
+
+`native GetShMemorySize(const memName[])`
+> ### Parameters:
+> * **memName** is the name of shared memory segment.
+> ### Return Value:
+> * returns -1 on fail.
+> * returns the size of the segment in bytes on success.

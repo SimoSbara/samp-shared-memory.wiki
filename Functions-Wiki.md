@@ -17,7 +17,7 @@
 > * returns 0 on success.
 > * returns 1 on fail if apiKey is empty.
 
-### Get Data from an existing Shared Memory Segment
+### Set System Prompt
 
 `native SetSystemPrompt(const systemPrompt[])`
 > ### Parameters:

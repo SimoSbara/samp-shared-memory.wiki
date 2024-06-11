@@ -4,4 +4,4 @@
 > ### Parameters:
 > * **prompt** is the response from Chat GPT.
 > * **response** is the response from Chat GPT.
-> * **playerid** is the playerid of who requested GPT.**
+> * **playerid** is the playerid of who requested GPT.
